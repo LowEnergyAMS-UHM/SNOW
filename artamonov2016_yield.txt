@@ -1,0 +1,41 @@
+# ====================================================================
+# Artamonov et al. (2016) JGR Space Physics 121, 117-128,
+# doi:10.1002/2015JA021993, Appendix A, Tables A1-A3
+# 6NM64 yield function for solar neutrons: Y(E, zenith angle, depth)
+#
+# Units:   counts m^2, per unit flux (one neutron per m^2) at the Earth's
+#          orbit, equal to the flux at the top of the atmosphere for
+#          vertical incidence. 
+# Columns: vertical atmospheric depth [g/cm^2], incident neutron kinetic
+#          energy [GeV], yield at zenith angles 0, 15, 30, 45, 60 deg
+#
+# Depths:  1000 (Table A1, sea level), 700 (Table A2), 500 (Table A3)
+# Energies 0.3-10 GeV:  the rows common to all three tables. The 0.05 and
+#          0.1 GeV rows of Tables A2 and A3 are not included.
+# Table A1 gives 1.02e-1 at 0 deg for both 7 and 10 GeV, as published.
+# ====================================================================
+# depth   E_GeV   Y0        Y15       Y30       Y45       Y60
+   500    0.3     3.31e-2   2.74e-2   1.75e-2   8.33e-3   3.45e-3
+   500    0.5     7.08e-2   5.72e-2   4.05e-2   1.85e-2   1.04e-2
+   500    0.7     9.50e-2   8.82e-2   5.83e-2   2.78e-2   1.24e-2
+   500    1       1.38e-1   1.18e-1   8.06e-2   3.96e-2   1.81e-2
+   500    3       4.03e-1   3.55e-1   2.69e-1   1.43e-1   5.62e-2
+   500    5       5.84e-1   5.37e-1   4.29e-1   2.26e-1   1.02e-1
+   500    7       7.59e-1   7.03e-1   5.54e-1   2.91e-1   1.38e-1
+   500    10      8.09e-1   7.72e-1   6.09e-1   3.51e-1   1.67e-1
+   700    0.3     3.98e-3   3.18e-3   1.93e-3   8.89e-4   3.74e-4
+   700    0.5     1.26e-2   1.05e-2   6.06e-3   2.36e-3   1.03e-3
+   700    0.7     1.93e-2   1.61e-2   9.23e-3   4.16e-3   1.75e-3
+   700    1       3.01e-2   2.14e-2   1.59e-2   6.03e-3   2.94e-3
+   700    3       1.35e-1   1.13e-1   7.57e-2   2.93e-2   9.95e-3
+   700    5       2.32e-1   2.05e-1   1.36e-1   5.47e-2   1.65e-2
+   700    7       3.41e-1   2.97e-1   2.07e-1   7.36e-2   2.05e-2
+   700    10      3.66e-1   3.29e-1   2.26e-1   9.84e-2   2.64e-2
+  1000    0.3     1.75e-4   1.54e-4   7.84e-5   4.33e-5   1.52e-5
+  1000    0.5     8.75e-4   6.15e-4   3.45e-4   8.24e-5   7.81e-5
+  1000    0.7     1.59e-3   9.22e-4   5.79e-4   2.03e-4   1.05e-4
+  1000    1       2.86e-3   2.15e-3   1.32e-3   3.49e-4   1.27e-4
+  1000    3       2.23e-2   1.84e-2   1.03e-2   2.58e-3   4.14e-4
+  1000    5       4.93e-2   4.46e-2   2.07e-2   6.53e-3   8.75e-4
+  1000    7       1.02e-1   7.38e-2   3.72e-2   9.79e-3   1.43e-3
+  1000    10      1.02e-1   9.07e-2   5.24e-2   1.38e-2   1.59e-3

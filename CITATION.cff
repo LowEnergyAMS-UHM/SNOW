@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SNOW: Solar Neutron Observability Worldmap"
+type: software
+authors:
+  - family-names: Dass
+    given-names: Abhinandan
+    affiliation: "University of Hawaiʻi at Mānoa"
+  - family-names: De
+    given-names: Birupaksha
+    affiliation: "Indian Institute of Science Education and Research, Kolkata"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/LowEnergyAMS-UHM/SNOW"
+keywords:
+  - solar neutrons
+  - neutron monitors
+  - heliophysics
+  - space weather
